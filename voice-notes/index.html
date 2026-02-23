@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Text Notes</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Voice to Text Notes</h1>
+            <div id="status" class="status">Ready to record</div>
+        </header>
+
+        <main>
+            <textarea id="note-text" placeholder="Your speech will appear here..." spellcheck="false"></textarea>
+
+            <div class="controls">
+                <button id="start-btn" class="btn-primary">
+                    <span class="material-symbols-rounded">mic</span>
+                    Start Speaking
+                </button>
+
+                <div class="secondary-controls">
+                    <button id="clear-btn" class="btn-secondary">
+                        <span class="material-symbols-rounded">delete</span>
+                        Clear Text
+                    </button>
+                    <button id="save-btn" class="btn-secondary">
+                        <span class="material-symbols-rounded">save</span>
+                        Save Note
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <section class="saved-notes">
+            <h2>Recent Notes</h2>
+            <div id="notes-list"></div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
